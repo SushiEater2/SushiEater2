@@ -42,12 +42,6 @@
 
 ---
 
-## 🌀 Fun Contribution Pattern  
-
-![checkerboard gif](https://github.com/SushiEater2/SushiEater2/blob/output/github-contribution-grid-checkerboard.gif)
-
----
-
 ## 📫 Let's Connect  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ishan-gaur-33693a367/)  
 [![Email](https://img.shields.io/badge/Email-D14836.svg?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ishangaur23166@gmail.com)  
